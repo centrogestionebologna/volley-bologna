@@ -7,7 +7,7 @@ export const ADMIN_NAME = 'Adriano';
 const configuredLogo = env.VITE_LOGO_URL;
 export const LOGO_URL =
   !configuredLogo || /^\/logo\.(svg|png)(\?.*)?$/.test(configuredLogo)
-    ? '/community-logo.png?v=3'
+    ? '/community-logo.png?v=4'
     : configuredLogo;
 
 export const firebaseConfig = {

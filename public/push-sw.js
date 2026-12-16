@@ -20,8 +20,8 @@ self.addEventListener('push', (event) => {
   const title = payload.title || 'Volley Bologna Community';
   const options = {
     body: payload.body || '',
-    icon: '/community-logo.png?v=3',
-    badge: '/community-logo.png?v=3',
+    icon: '/community-logo.png?v=4',
+    badge: '/community-logo.png?v=4',
     data: { url: payload.url || '/' },
   };
   if (payload.tag) options.tag = payload.tag;

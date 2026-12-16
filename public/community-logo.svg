@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Volley Bologna Community">
+  <!-- Fiamma: sagoma scura di base -->
+  <path fill="#231F20" d="M 120 262 C 200 158 320 66 442 4 C 426 42 398 84 352 124 L 508 40 C 482 82 436 132 384 176 L 478 148 C 446 180 404 208 362 230 L 420 258 C 374 286 326 316 276 352 L 120 390 Z"/>
+  <!-- Fiamma rossa -->
+  <path fill="#ED1C24" d="M 152 270 C 222 176 332 92 428 28 C 412 58 386 94 344 130 L 482 66 C 458 102 416 144 372 180 L 448 164 C 420 188 388 210 352 230 L 396 250 C 356 274 314 300 278 332 Z"/>
+  <!-- Vano bianco interno della fiamma -->
+  <path fill="#FFFFFF" d="M 190 282 L 246 202 L 240 248 L 304 174 L 294 234 L 356 176 L 328 246 L 394 206 L 346 282 L 280 334 Z"/>
+  <!-- Lingua arancione -->
+  <path fill="#F7941D" d="M 212 290 L 260 228 L 254 266 L 306 206 L 296 254 L 346 204 L 324 262 L 372 226 L 332 292 L 276 332 Z"/>
+
+  <!-- Palla -->
+  <defs>
+    <clipPath id="ballClip">
+      <circle cx="150" cy="355" r="132"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#ballClip)">
+    <circle cx="150" cy="355" r="134" fill="#FFE01B"/>
+    <!-- Spicchi blu -->
+    <path fill="#27B7F2" d="M 6 332 C 28 268 96 224 172 220 C 140 254 118 300 112 352 C 70 354 28 348 6 332 Z"/>
+    <path fill="#27B7F2" d="M 188 220 C 236 240 270 282 282 338 C 250 312 220 298 186 296 C 196 270 196 244 188 220 Z"/>
+    <path fill="#27B7F2" d="M 148 390 C 208 408 262 388 286 342 C 288 422 240 480 164 490 C 150 462 142 424 148 390 Z"/>
+    <!-- Cuciture: bordo bianco e linea scura -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path stroke="#FFFFFF" stroke-width="24" d="M 8 334 C 62 300 128 286 196 300"/>
+      <path stroke="#231F20" stroke-width="14" d="M 8 334 C 62 300 128 286 196 300"/>
+      <path stroke="#FFFFFF" stroke-width="24" d="M 188 222 C 226 272 232 336 206 384"/>
+      <path stroke="#231F20" stroke-width="14" d="M 188 222 C 226 272 232 336 206 384"/>
+      <path stroke="#FFFFFF" stroke-width="24" d="M 96 490 C 106 438 146 402 206 388"/>
+      <path stroke="#231F20" stroke-width="14" d="M 96 490 C 106 438 146 402 206 388"/>
+    </g>
+  </g>
+  <!-- Bordo palla -->
+  <circle cx="150" cy="355" r="138" fill="none" stroke="#231F20" stroke-width="20"/>
+</svg>
