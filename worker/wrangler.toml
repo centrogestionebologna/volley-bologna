@@ -6,7 +6,7 @@
 #          npx wrangler secret put MAINTENANCE_SECRET
 name = "volley-bologna-push"
 main = "src/index.js"
-compatibility_date = "2026-01-01"
+compatibility_date = "2026-11-12"
 
 [observability]
 enabled = true
@@ -18,8 +18,8 @@ enabled = true
 crons = ["* * * * *"]
 
 [vars]
-FIREBASE_PROJECT_ID = "sostituisci-con-il-tuo-project-id"
+FIREBASE_PROJECT_ID = "volley-bologna"
 # Chiave pubblica VAPID (la stessa che finisce in VITE_VAPID_PUBLIC_KEY).
-VAPID_PUBLIC_KEY = "sostituisci-con-la-chiave-pubblica"
+VAPID_PUBLIC_KEY = "BEP_gplohjrMx6Z5lF3htoAQ7t9Lns6vvopIb7EeDDAbM9-z5VzmzwnKEyvNd3SU2WLvuOCOpMySm9LaQZFfFms"
 # mailto: o URL del sito: obbligatorio per i push service (RFC 8292).
-VAPID_SUBJECT = "mailto:tua-email@example.com"
+VAPID_SUBJECT = "mailto:centrogestionebologna@gmail.com"
